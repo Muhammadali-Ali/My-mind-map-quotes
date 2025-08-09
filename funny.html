@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Funny Quotes</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Segoe UI, sans-serif;background:linear-gradient(135deg,#f7b733,#fc4a1a);color:#111;padding:30px}
+  .back{position:fixed;left:20px;top:20px;background:rgba(0,0,0,0.35);color:#fff;padding:8px 12px;border-radius:20px;text-decoration:none;z-index:999}
+  h1{text-align:center;margin-top:10px}
+  .quote{max-width:900px;margin:18px auto;background:#fff;padding:18px;border-radius:12px;box-shadow:0 8px 18px rgba(0,0,0,0.12);font-weight:700}
+  .urdu{opacity:.85;font-size:0.95rem;margin-top:8px;color:#333;font-weight:600}
+  
+  * { margin:0; padding:0; box-sizing:border-box; scroll-behavior:smooth; }
+    .dark-mode { background:#111; color:#e82048; }
+    .toggle-btn { position:fixed; top:20px; right:20px; z-index:9999; padding:10px 20px; background: rgba(0,0,0,0.6); color:white; border:none; border-radius:30px; cursor:pointer; }
+    .typewriter { width:100%; overflow:hidden; white-space:nowrap; border-right:3px solid #fff; animation: typing 4s steps(40,end), blink .75s step-end infinite; font-size:1.25em; text-align:center; margin:18px 0; }
+    @keyframes typing { from{width:0} to{width:100%} } @keyframes blink { from,to{border-color:transparent} 50%{border-color:white} }
+    .section { padding:30px; text-align:center; }
+    .my-table { width:100%; border-collapse:collapse; margin-top:18px; max-width:1000px; margin-left:auto; margin-right:auto; }
+    .my-table td { border:1px solid rgba(255,255,255,0.12); padding:22px; text-align:center; font-family:Arial; font-size:16px; background: rgba(255,255,255,0.06); backdrop-filter: blur(4px); color:#fff; cursor:pointer; border-radius:10px; transition:transform .18s, background .18s; }
+    .my-table td:hover { transform: translateY(-6px); background: rgba(255,255,255,0.12); }
+    .glass-card { background: rgba(255,255,255,0.08); padding:18px; margin:18px auto; max-width:680px; border-radius:12px; backdrop-filter: blur(8px); box-shadow:0 6px 18px rgba(0,0,0,0.15); }
+    .particles { position:fixed; top:0; left:0; width:100vw; height:100vh; z-index:-1; }
+    footer { text-align:center; padding:18px 0; color:#fff7; }
+    /* small responsive */
+    @media(max-width:700px){ .my-table td{display:block; margin:8px auto; width:90%;} }
+    /* back-button style for other pages uses same look */
+</style>
+</head>
+
+<body>
+  <a class="back" href="mind.html">⬅ Back</a>
+   <button class="toggle-btn" onclick="toggleMode()">🌓</button>
+  <h1>😂 Funny Quotes</h1>
+
+  <!-- 50 funny cards: English then Urdu -->
+  <div class="quote">“I am on a seafood diet. I see food and I eat it.”<div class="urdu">"میں سمندری خوراک ڈائیٹ پر ہوں — میں کھانا دیکھتا ہوں اور کھا لیتا ہوں۔"</div></div>
+
+  <div class="quote">“Life is short. Smile while you still have teeth.”<div class="urdu">"زندگی مختصر ہے — جب تک دانت ہیں مسکرایا کرو۔"</div></div>
+
+  <div class="quote">“I’m not arguing, I’m just explaining why I’m right.”<div class="urdu">"میں بحث نہیں کر رہا — میں بس سمجھا رہا ہوں کہ میں درست کیوں ہوں۔"</div></div>
+
+  <div class="quote">“My bed is a magical place where I suddenly remember everything I forgot to do.”<div class="urdu">"میرا بستر ایک جادوئی جگہ ہے جہاں اچانک وہ سب یاد آ جاتا ہے جو میں بھول گیا تھا۔"</div></div>
+
+  <div class="quote">“If a book about failures doesn't sell, is it a success?”<div class="urdu">"اگر ناکامیوں کی کتاب نہیں بکتی تو کیا وہ کامیاب کہلائے گی؟"</div></div>
+
+  <div class="quote">“I'm multitasking: I can listen, ignore and forget at the same time.”<div class="urdu">"میں ملٹی ٹاسک کر رہا ہوں: سن بھی سکتا ہوں، نظرانداز بھی کر سکتا ہوں اور بھول بھی سکتا ہوں — ایک ساتھ۔"</div></div>
+
+  <div class="quote">“I put my phone in airplane mode, but it's not flying.”<div class="urdu">"میں نے فون کو ائیرپلین موڈ میں رکھا مگر وہ نہیں اڑ رہا۔"</div></div>
+
+  <div class="quote">“A balanced diet means a cupcake in each hand.”<div class="urdu">"متوازن غذا کا مطلب — ہر ہاتھ میں ایک کپ کیک۔"</div></div>
+
+  <div class="quote">“I followed a diet but it didn’t follow me back.”<div class="urdu">"میں نے ڈائیٹ کو فالو کیا مگر اس نے مجھے واپس فالو نہیں کیا۔"</div></div>
+
+  <div class="quote">“I used to think I was indecisive, but now I'm not sure.”<div class="urdu">"میں سوچتا تھا میں غیر یقینی ہوں — مگر اب مجھے یقین نہیں۔"</div></div>
+
+  <div class="quote">“My wallet is like an onion — opening it makes me cry.”<div class="urdu">"میرا بٹوہ پیاز جیسا ہے — کھولتے ہی آنکھیں بھر آتی ہیں۔"</div></div>
+
+  <div class="quote">“I'm not lazy, I'm on energy-saving mode.”<div class="urdu">"میں سست نہیں — میں انرجی سیونگ موڈ پر ہوں۔"</div></div>
+
+  <div class="quote">“Even my imaginary friend has abandonment issues.”<div class="urdu">"میرے فرضی دوست کو بھی ترک کیے جانے کے مسائل ہیں۔"</div></div>
+
+  <div class="quote">“I told myself I should stop drinking, but I'm not about to listen to a drunk who talks to himself.”<div class="urdu">"میں نے خود سے کہا کہ شراب چھوڑ دینی چاہیے — مگر خود سے بات کرنے والے نشے میں نہیں سنتا۔"</div></div>
+
+  <div class="quote">“I don’t trip—I do random gravity checks.”<div class="urdu">"میں لڑھکتا نہیں — میں صرف کشش ثقل کے ریینڈم چیک کرتا ہوں۔"</div></div>
+
+  <div class="quote">“If you think nobody cares if you're alive, try missing a couple of payments.”<div class="urdu">"اگر لگتا ہے کوئی پرواہ نہیں کرتا تو کچھ ادایگیاں بند کر کے دیکھو۔"</div></div>
+
+  <div class="quote">“I love deadlines. I like the whooshing sound they make as they fly by.”<div class="urdu">"مجھے ڈیڈ لائنز پسند ہیں — جب وہ گزر جاتی ہیں تو جوشنگ کی آواز اچھا لگتا ہے۔"</div></div>
+
+  <div class="quote">“Sometimes I pretend to be normal — but it gets boring so I go back to being me.”<div class="urdu">"کبھی کبھی میں نارمل ہونے کا ڈرامہ کرتا ہوں — مگر بور ہو جاتا ہے تو واپس خود ہی ہوجاتا ہوں۔"</div></div>
+
+  <div class="quote">“If you can't convince them, confuse them.”<div class="urdu">"اگر قائل نہیں کر سکتے تو الجھا دو۔"</div></div>
+
+  <div class="quote">“Maybe you should eat a cupcake instead of making everyone follow your weird diet rules.”<div class="urdu">"شاید تمہیں کپ کیک کھانا چاہیے بجائے اس کے کہ سب کو تمہارے عجیب ڈائیٹ رولز پر چلاؤ۔"</div></div>
+
+  <div class="quote">“I don't need an inspirational quote; I need coffee.”<div class="urdu">"مجھے حوصلہ افزائی کی ضرورت نہیں — مجھے کافی چاہیے۔"</div></div>
+
+  <div class="quote">“Sometimes I shock myself with the smart things I say — then I remember what I had for breakfast.”<div class="urdu">"کبھی میں خود کو اپنے کہے ہوئے عقل مند الفاظ سے حیران کرتا ہوں — پھر ناشتہ یاد آ جاتا ہے۔"</div></div>
+
+  <div class="quote">“Maybe if we tell people the brain is an app they will update it.”<div class="urdu">"شاید ہم نے لوگوں کو بتایا کہ دماغ ایک ایپ ہے تو وہ اپڈیٹ کر لیں گے۔"</div></div>
+
+  <div class="quote">“I work out — just kidding, I chase my goals from the couch.”<div class="urdu">"میں ورزش کرتا ہوں — مذاق کر رہا ہوں، صوفے سے اپنے مقاصد کا پیچھا کرتا ہوں۔"</div></div>
+
+  <div class="quote">“I planned to be productive today but the alarm had other plans.”<div class="urdu">"آج پروڈکٹیو ہونے کا منصوبہ تھا مگر الارم کے دوسرے منصوبے تھے۔"</div></div>
+
+  <div class="quote">“I put the 'pro' in procrastinate.”<div class="urdu">"میں نے 'pro' کو procrastinate میں ڈال دیا۔"</div></div>
+
+  <div class="quote">“My brain has too many tabs open.”<div class="urdu">"میرے دماغ میں بہت سی ٹیبز کھلی ہوئی ہیں۔"</div></div>
+
+  <div class="quote">“I’d explain it to you but I left my crayons at home.”<div class="urdu">"میں تمہیں سمجھاتا مگر رنگ گھر میں چھوڑ آئے ہیں۔"</div></div>
+
+  <div class="quote">“Life is like a camera—focus on what’s important, capture the good times.”<div class="urdu">"زندگی کیمرا جیسی ہے — اہم چیزوں پر فوکس کرو، اچھے لمحات قید کرو۔"</div></div>
+
+  <div class="quote">“Sarcasm: My native language.”<div class="urdu">"طنز: میری مادری زبان۔"</div></div>
+
+  <div class="quote">“If at first you don’t succeed then skydiving definitely isn’t for you.”<div class="urdu">"اگر پہلی بار کامیاب نہ ہوئے تو اسکائی ڈائیونگ یقینی طور پر تمہارے لیے نہیں۔"</div></div>
+
+  <div class="quote">“I have a degree in sarcasm.”<div class="urdu">"میرے پاس طنز میں ڈگری ہے۔"</div></div>
+
+  <div class="quote">“Of course I talk to myself — sometimes I need expert advice.”<div class="urdu">"ضرور میں خود سے بات کرتا ہوں — کبھی کبھار مجھے ماہر مشورہ درکار ہوتا ہے۔"</div></div>
+
+  <div class="quote">“If you think education is expensive, try ignorance.”<div class="urdu">"اگر تعلیم مہنگی لگتی ہے تو جہالت آزماؤ۔"</div></div>
+
+  <div class="quote">“I followed my heart and it led me to the fridge.”<div class="urdu">"میں نے دل کی سنی اور وہ مجھے فرج کی طرف لے گیا۔"</div></div>
+
+  <div class="quote">“I’m on a whiskey diet — I’ve lost three days already.”<div class="urdu">"میں وہسکی ڈائیٹ پر ہوں — پہلے ہی تین دن کھو چکا/چکی ہوں۔"</div></div>
+
+  <div class="quote">“Sometimes I listen to people and wonder: where did this brain come from?”<div class="urdu">"کبھی لوگوں کو سنتا ہوں اور سوچتا ہوں: یہ دماغ کہاں سے آیا؟"</div></div>
+
+  <div class="quote">“If at first you don’t succeed, then skydiving isn’t for you.”<div class="urdu">"اگر پہلی بار کامیاب نہ ہوئے تو اسکائی ڈائیونگ تمہارے لیے نہیں۔"</div></div>
+
+  <div class="quote">“I tried to be normal once. Worst two minutes ever.”<div class="urdu">"ایک بار نارمل بننے کی کوشش کی — بدترین دو منٹ۔"</div></div>
+
+  <div class="quote">“I’m not procrastinating. I’m doing side quests.”<div class="urdu">"میں ٹال مٹول نہیں کر رہا — میں سائیڈ کویسٹس کر رہا ہوں۔"</div></div>
+
+  <div class="quote">“Common sense is like deodorant — the people who need it most never use it.”<div class="urdu">"عام فہم ڈیورینٹ جیسا ہے — جسے سب سے زیادہ ضرورت ہوتی ہے وہ کبھی استعمال نہیں کرتا۔"</div></div>
+
+  <div class="quote">“If you can’t dazzle them with brilliance, baffle them with nonsense.”<div class="urdu">"اگر تم انہیں ہوشیاری سے چکا نہ سکو تو فضول باتوں سے حیران کر دو۔"</div></div>
+
+  <div class="quote">“I like long walks — especially when they are taken by people who annoy me.”<div class="urdu">"مجھے لمبی سیر پسند ہے — خاص طور پر جب وہ لوگ کریں جو مجھے تنگ کرتے ہیں۔"</div></div>
+
+  <div class="quote">“Sometimes the best part of my day is seeing the sunrise — through blinds, while still half asleep.”<div class="urdu">"کبھی دن کا بہترین حصہ سورج نکلتے دیکھنا ہوتا ہے — بلائنڈ کے پیچھے، آدھے سوتے ہوئے۔"</div></div>
+
+<div style="text-align:center;color:#666;margin-top:18px;font-size:0.95rem">© 2025 My Mind Map —Created by A.M.CHUGHTAI</div>
+<script>   
+ // Dark mode
+    function toggleMode(){ document.body.classList.toggle('dark-mode'); }
+	</script>
+</body>
+</html>

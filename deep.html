@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Deep Thoughts</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Segoe UI, sans-serif;background:linear-gradient(135deg,#ff9a9e,#fad0c4);color:#111;padding:30px}
+  .back{position:fixed;left:20px;top:20px;background:rgba(0,0,0,0.4);color:#fff;padding:8px 12px;border-radius:20px;text-decoration:none;z-index:999}
+  h1{text-align:center;margin-top:10px}
+  .quote{max-width:900px;margin:18px auto;background:rgba(255,255,255,0.95);padding:20px;border-radius:12px;box-shadow:0 8px 20px rgba(0,0,0,0.1);font-weight:700;font-size:1.05rem}
+  .urdu{opacity:.85;font-size:0.95rem;margin-top:8px;color:#333;font-weight:600}
+  
+    * { margin:0; padding:0; box-sizing:border-box; scroll-behavior:smooth; }
+    .dark-mode { background:#111; color:#e82048; }
+    .toggle-btn { position:fixed; top:20px; right:20px; z-index:9999; padding:10px 20px; background: rgba(0,0,0,0.6); color:white; border:none; border-radius:30px; cursor:pointer; }
+    .typewriter { width:100%; overflow:hidden; white-space:nowrap; border-right:3px solid #fff; animation: typing 4s steps(40,end), blink .75s step-end infinite; font-size:1.25em; text-align:center; margin:18px 0; }
+    @keyframes typing { from{width:0} to{width:100%} } @keyframes blink { from,to{border-color:transparent} 50%{border-color:white} }
+    .section { padding:30px; text-align:center; }
+    .my-table { width:100%; border-collapse:collapse; margin-top:18px; max-width:1000px; margin-left:auto; margin-right:auto; }
+    .my-table td { border:1px solid rgba(255,255,255,0.12); padding:22px; text-align:center; font-family:Arial; font-size:16px; background: rgba(255,255,255,0.06); backdrop-filter: blur(4px); color:#fff; cursor:pointer; border-radius:10px; transition:transform .18s, background .18s; }
+    .my-table td:hover { transform: translateY(-6px); background: rgba(255,255,255,0.12); }
+    .glass-card { background: rgba(255,255,255,0.08); padding:18px; margin:18px auto; max-width:680px; border-radius:12px; backdrop-filter: blur(8px); box-shadow:0 6px 18px rgba(0,0,0,0.15); }
+    .particles { position:fixed; top:0; left:0; width:100vw; height:100vh; z-index:-1; }
+    footer { text-align:center; padding:18px 0; color:#fff7; }
+    /* small responsive */
+    @media(max-width:700px){ .my-table td{display:block; margin:8px auto; width:90%;} }
+    /* back-button style for other pages uses same look */
+</style>
+</head>
+<body>
+  <a class="back" href="mind.html">⬅ Back</a>
+  <button class="toggle-btn" onclick="toggleMode()">🌓</button>
+  <h1>🧠 Deep Thoughts</h1>
+
+  <!-- 50 deep thoughts: English then Urdu -->
+  <div class="quote">“We all have two lives. The second one begins when we realize we only have one.”<div class="urdu">"ہم سب کی دو زندگیاں ہیں — دوسرا اُس وقت شروع ہوتا ہے جب ہمیں احساس ہوتا ہے کہ ہمارے پاس صرف ایک ہے۔"</div></div>
+
+  <div class="quote">“The quieter you become, the more you are able to hear.”<div class="urdu">"جتنا خاموش ہوجاؤ گے، اتنا زیادہ سن پاؤ گے۔"</div></div>
+
+  <div class="quote">“Don't trade your authenticity for approval.”<div class="urdu">"اپنی اصلیت کو قبولیت کے لیے مت بیچو۔"</div></div>
+
+  <div class="quote">“Not all those who wander are lost.”<div class="urdu">"ہر بھٹکے ہوئے کا راستہ کھویا ہوا نہیں ہوتا۔"</div></div>
+
+  <div class="quote">“You are not a drop in the ocean. You are the entire ocean in a drop.”<div class="urdu">"تم سمندر کا ایک قطرہ نہیں — تم ایک قطرہ میں پورا سمندر ہو۔"</div></div>
+
+  <div class="quote">“Pain is inevitable. Suffering is optional.”<div class="urdu">"درد ناگزیر ہے — تکلیف اختیاری ہے۔"</div></div>
+
+  <div class="quote">“The wound is the place where the light enters you.”<div class="urdu">"زخم وہ جگہ ہے جہاں روشنی تم میں داخل ہوتی ہے۔"</div></div>
+
+  <div class="quote">“You do not find the happy life. You make it.”<div class="urdu">"خوشگوار زندگی تم پاتے نہیں — تم بناتے ہو۔"</div></div>
+
+  <div class="quote">“To be yourself in a world that is constantly trying to make you something else is the greatest accomplishment.”<div class="urdu">"دنیا جو تمہیں مسلسل بدلنا چاہتی ہے میں خود ہونا سب سے بڑی کامیابی ہے۔"</div></div>
+
+  <div class="quote">“Your mind is a garden. Your thoughts are the seeds.”<div class="urdu">"تمہارا دماغ ایک باغ ہے — تمہارے خیالات بیج ہیں۔"</div></div>
+
+  <div class="quote">“What you seek is seeking you.”<div class="urdu">"جو تم ڈھونڈ رہے ہو وہ تمہیں ڈھونڈ رہا ہے۔"</div></div>
+
+  <div class="quote">“The only real voyage of discovery consists not in seeking new landscapes, but in having new eyes.”<div class="urdu">"حقیقی تلاش نئے منظر نہیں بلکہ نئے نگاہیں مانگتی ہے۔"</div></div>
+
+  <div class="quote">“You will not be punished for your anger, you will be punished by your anger.”<div class="urdu">"تمہیں تمہارے غصے کی سزا نہیں دی جائے گی — تم خود اپنے غصے سے سزا پاؤ گے۔"</div></div>
+
+  <div class="quote">“Sometimes the smallest step in the right direction ends up being the biggest step of your life.”<div class="urdu">"کبھی ایک چھوٹا سا قدم صحیح سمت میں تمہاری زندگی کا سب سے بڑا قدم بن جاتا ہے۔"</div></div>
+
+  <div class="quote">“Silence is a source of great strength.”<div class="urdu">"خاموشی عظیم طاقت کا ذریعہ ہے۔"</div></div>
+
+  <div class="quote">“You cannot swim for new horizons until you have courage to lose sight of the shore.”<div class="urdu">"نئے افقوں تک نہیں پہنچ سکتے جب تک کنارے کو دیکھنا چھوڑ دینے کی ہمت نہ ہو۔"</div></div>
+
+  <div class="quote">“Your task is not to foresee the future, but to enable it.”<div class="urdu">"تمہارا کام مستقبل کی پیشگوئی نہیں بلکہ اسے ممکن بنانا ہے۔"</div></div>
+
+  <div class="quote">“If you light a lamp for someone else it will also brighten your path.”<div class="urdu">"اگر تم کسی کے لیے چراغ جلاتے ہو تو وہ تمہارا راستہ بھی روشن کرے گا۔"</div></div>
+
+  <div class="quote">“Life is the dancer and you are the dance.”<div class="urdu">"زندگی رقاصہ ہے اور تم رقص ہو۔"</div></div>
+
+  <div class="quote">“Sometimes the world pushes you to your knees and that's where you find yourself.”<div class="urdu">"کبھی دنیا تمہیں گھٹنوں پر دھکیل دیتی ہے اور وہاں تم خود کو پاتے ہو۔"</div></div>
+
+  <div class="quote">“The best time for new beginnings is now.”<div class="urdu">"نئے آغاز کا بہترین وقت ابھی ہے۔"</div></div>
+
+  <div class="quote">“We are shaped by our thoughts; we become what we think.”<div class="urdu">"ہم اپنے خیالات سے بنے ہیں؛ ہم وہی بن جاتے ہیں جو ہم سوچتے ہیں۔"</div></div>
+
+  <div class="quote">“A ship in harbor is safe — but that is not what ships are built for.”<div class="urdu">"بندرگاہ میں جہاز محفوظ ہوتا ہے — مگر جہاز اسی چیز کے لیے بنائے نہیں گئے۔"</div></div>
+
+  <div class="quote">“The first step toward getting somewhere is to decide that you are not going to stay where you are.”<div class="urdu">"کسی مقام تک پہنچنے کا پہلا قدم یہ فیصلہ کرنا ہے کہ تم وہیں نہیں رہو گے جہاں ہو۔"</div></div>
+
+  <div class="quote">“The quieter the mind, the louder the heart.”<div class="urdu">"جتنا دماغ خاموش ہوگا، دل اتنا ہی اونچا بولے گا۔"</div></div>
+
+  <div class="quote">“Where there is love there is life.”<div class="urdu">"جہاں محبت ہوتی ہے وہاں زندگی ہوتی ہے۔"</div></div>
+
+  <div class="quote">“You cannot go back and change the beginning, but you can start where you are and change the ending.”<div class="urdu">"تم واپس جا کر آغاز نہیں بدل سکتے مگر جہاں ہو وہیں سے شروع کر کے انجام بدل سکتے ہو۔"</div></div>
+
+  <div class="quote">“The soul always knows what to do to heal itself. The challenge is to silence the mind.”<div class="urdu">"روح جانتی ہے خود کو کیسے شفا دینا ہے — چیلنج دماغ کو خاموش کرنا ہے۔"</div></div>
+
+  <div class="quote">“Time you enjoy wasting is not wasted time.”<div class="urdu">"وقت جو تم خوشی سے ضائع کرتے ہو وہ ضائع نہیں ہوتا۔"</div></div>
+
+  <div class="quote">“Every morning we are born again. What we do today matters most.”<div class="urdu">"ہر صبح ہم پھر پیدا ہوتے ہیں — جو آج کرتے ہیں وہ سب سے اہم ہے۔"</div></div>
+
+  <div class="quote">“In the depth of winter I finally learned that within me there lay an invincible summer.”<div class="urdu">"سردیوں کی گہرائی میں میں نے سیکھا کہ میرے اندر ایک ناقابل تسخیر گرمیاں ہیں۔"</div></div>
+
+  <div class="quote">“You are not what happened to you. You are what you choose to become.”<div class="urdu">"تم وہ نہیں جو تمہارے ساتھ ہوا — تم وہ ہو جو تم بننے کا انتخاب کرتے ہو۔"</div></div>
+
+  <div class="quote">“Look at the sky — remind yourself of the vastness.”<div class="urdu">"آسمان کی طرف دیکھو — وسیعیت کا احساس کرو۔"</div></div>
+
+  <div class="quote">“Simplicity is the ultimate sophistication.”<div class="urdu">"سادگی ہی اعلیٰ نفاست ہے۔"</div></div>
+
+  <div class="quote">“The meaning of life is to find your gift. The purpose of life is to give it away.”<div class="urdu">"زندگی کا مطلب اپنا تحفہ تلاش کرنا ہے — مقصد اسے بانٹنا ہے۔"</div></div>
+
+  <div class="quote">“Sometimes you must lose everything to find yourself.”<div class="urdu">"کبھی تمہیں خود کو پانے کے لیے سب کچھ کھونا پڑتا ہے۔"</div></div>
+
+  <div class="quote">“Be kind, for everyone you meet is fighting a hard battle.”<div class="urdu">"مہربان رہو — ہر شخص کسی مشکل جنگ لڑ رہا ہوتا ہے۔"</div></div>
+
+  <div class="quote">“To live is the rarest thing in the world. Most people exist, that is all.”<div class="urdu">"جینا دنیا میں نایاب بات ہے — زیادہ لوگ صرف وجود رکھتے ہیں۔"</div></div>
+
+  <div class="quote">“Your scars are proof that you have survived.”<div class="urdu">"تمہارے زخم اس بات کا ثبوت ہیں کہ تم بچ گئے ہو۔"</div></div>
+
+  <div class="quote">“When you change the way you look at things, the things you look at change.”<div class="urdu">"جب تم چیزوں کو دیکھنے کا طرٖق بدلتے ہو تو وہ چیزیں بدل جاتی ہیں۔"</div></div>
+
+  <div class="quote">“Don't let your past steal your present.”<div class="urdu">"اپنے ماضی کو اپنا حال چرانی نہ دو۔"</div></div>
+
+  <div class="quote">“There is a crack in everything — that’s how the light gets in.”<div class="urdu">"ہر چیز میں دراڑ ہوتی ہے — اسی سے روشنی اندر آتی ہے۔"</div></div>
+
+  <div class="quote">“Be here now.”<div class="urdu">"یہاں موجود رہو۔"</div></div>
+
+<div style="text-align:center;color:#666;margin-top:18px;font-size:0.95rem">© 2025 My Mind Map —Created by A.M.CHUGHTAI</div>
+
+<script>   
+ // Dark mode
+    function toggleMode(){ document.body.classList.toggle('dark-mode'); }
+	</script>
+</body>
+</html>

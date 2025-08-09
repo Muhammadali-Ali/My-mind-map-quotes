@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Islamic Quotes</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:Segoe UI, sans-serif;background:linear-gradient(135deg,#edf7f1,#dff3ee);color:#111;padding:30px}
+  .back{position:fixed;left:20px;top:20px;background:rgba(0,0,0,0.4);color:#fff;padding:8px 12px;border-radius:20px;text-decoration:none;z-index:999}
+  h1{text-align:center;margin-top:10px;color:#125d3f}
+  .card{max-width:900px;margin:18px auto;background:rgba(255,255,255,0.98);padding:20px;border-radius:12px;box-shadow:0 8px 20px rgba(0,0,0,0.06);font-weight:700}
+  .arabic{font-family: 'Noto Naskh Arabic', 'Segoe UI', sans-serif; font-size:1.2rem; text-align:right; direction:rtl; color:#0b3f2f}
+  .urdu{margin-top:8px;font-size:1rem;color:#0b2b1f; font-weight:600; text-align:right; direction:rtl;}
+  .eng{margin-top:8px;font-size:.95rem;color:#333}
+  .ref{margin-top:10px;font-size:.88rem;color:#666;font-style:italic}
+  
+    * { margin:0; padding:0; box-sizing:border-box; scroll-behavior:smooth; }
+    .dark-mode { background:#111; color:#ccc; }
+    .toggle-btn { position:fixed; top:20px; right:20px; z-index:9999; padding:10px 20px; background: rgba(0,0,0,0.6); color:white; border:none; border-radius:30px; cursor:pointer; }
+    .typewriter { width:100%; overflow:hidden; white-space:nowrap; border-right:3px solid #fff; animation: typing 4s steps(40,end), blink .75s step-end infinite; font-size:1.25em; text-align:center; margin:18px 0; }
+    @keyframes typing { from{width:0} to{width:100%} } @keyframes blink { from,to{border-color:transparent} 50%{border-color:white} }
+    .section { padding:30px; text-align:center; }
+    .my-table { width:100%; border-collapse:collapse; margin-top:18px; max-width:1000px; margin-left:auto; margin-right:auto; }
+    .my-table td { border:1px solid rgba(255,255,255,0.12); padding:22px; text-align:center; font-family:Arial; font-size:16px; background: rgba(255,255,255,0.06); backdrop-filter: blur(4px); color:#fff; cursor:pointer; border-radius:10px; transition:transform .18s, background .18s; }
+    .my-table td:hover { transform: translateY(-6px); background: rgba(255,255,255,0.12); }
+    .glass-card { background: rgba(255,255,255,0.08); padding:18px; margin:18px auto; max-width:680px; border-radius:12px; backdrop-filter: blur(8px); box-shadow:0 6px 18px rgba(0,0,0,0.15); }
+    .particles { position:fixed; top:0; left:0; width:100vw; height:100vh; z-index:-1; }
+    footer { text-align:center; padding:18px 0; color:#fff7; }
+    /* small responsive */
+    @media(max-width:700px){ .my-table td{display:block; margin:8px auto; width:90%;} }
+    /* back-button style for other pages uses same look */
+</style>
+</head>
+<body>
+  <a class="back" href="mind.html">⬅ Back</a>
+  <button class="toggle-btn" onclick="toggleMode()">🌓</button>
+  <h1>✨ اقوالِ اسلامی — Islamic Quotes</h1>
+
+  <!-- Islamic cards: Arabic / Urdu / English / Reference -->
+  <div class="card">
+    <div class="arabic">إِنَّ مَعَ الْعُسْرِ يُسْرًا</div>
+    <div class="urdu">بے شک مشکل کے ساتھ آسانی ہے۔</div>
+    <div class="eng">Indeed, with hardship comes ease.</div>
+    <div class="ref">Quran 94:6</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">فَإِنَّ مَعَ الْعُسْرِ يُسْرًا</div>
+    <div class="urdu">پس بے شک مشکل کے ساتھ آسانی ہے۔</div>
+    <div class="eng">So indeed, with hardship is ease.</div>
+    <div class="ref">Quran 94:5</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">رَبِّ اشْرَحْ لِي صَدْرِي</div>
+    <div class="urdu">اے میرے رب! میرے سینے کو وسیع فرما۔</div>
+    <div class="eng">My Lord, expand for me my chest [grant me confidence].</div>
+    <div class="ref">Quran 20:25</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">إِنَّ اللَّهَ مَعَ الصَّابِرِينَ</div>
+    <div class="urdu">بے شک اللہ صبر کرنے والوں کے ساتھ ہے۔</div>
+    <div class="eng">Indeed, Allah is with the patient.</div>
+    <div class="ref">Quran 2:153</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ</div>
+    <div class="urdu">بنیاد اعمال نیتوں پر ہے۔</div>
+    <div class="eng">Actions are judged by intentions.</div>
+    <div class="ref">Hadith</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">قُلْ هُوَ اللَّهُ أَحَدٌ</div>
+    <div class="urdu">کہہ دو: وہ اللہ ایک ہے۔</div>
+    <div class="eng">Say: He is Allah, [who is] One.</div>
+    <div class="ref">Quran 112:1</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">وَاذْكُرُوا نِعْمَتَ اللَّهِ عَلَيْكُمْ</div>
+    <div class="urdu">اور اللہ کی نعمتوں کو یاد رکھو جو تم پر ہیں۔</div>
+    <div class="eng">And remember the favor of Allah upon you.</div>
+    <div class="ref">Quran 16:18</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">إِنَّ اللَّهَ غَفُورٌ رَحِيمٌ</div>
+    <div class="urdu">بے شک اللہ بخشنے والا مہربان ہے۔</div>
+    <div class="eng">Indeed, Allah is Forgiving and Merciful.</div>
+    <div class="ref">Quran 2:199</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">أَقْرَبُ مَا يَكُونُ الْعَبْدُ مِن رَبِّهِ وَهُوَ سَاجِدٌ</div>
+    <div class="urdu">عبد اپنے رب کے قریب ترین ہوتا ہے جب وہ سجدہ کر رہا ہوتا ہے۔</div>
+    <div class="eng">The closest a servant is to his Lord is while prostrating.</div>
+    <div class="ref">Hadith</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">وَاعْبُدْ رَبَّكَ حَتَّىٰ يَأْتِيَكَ الْيَقِينُ</div>
+    <div class="urdu">اپنے رب کی عبادت کرتے رہو یہاں تک کہ تمہارے پاس یقین (موت) آ جائے۔</div>
+    <div class="eng">And worship your Lord until there comes to you the certainty (death).</div>
+    <div class="ref">Quran 15:99</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">مَنْ عَرَفَ نَفْسَهُ فَقَدْ عَرَفَ رَبَّهُ</div>
+    <div class="urdu">جس نے خود کو پہچانا وہ اپنے رب کو پہچان چکا۔</div>
+    <div class="eng">He who knows himself knows his Lord.</div>
+    <div class="ref">Hadith (scholarly phrasing)</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">وَمَنْ يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ</div>
+    <div class="urdu">اور جو اللہ پر بھروسہ کرے اللہ اس کے لیے کافی ہے۔</div>
+    <div class="eng">And whoever relies upon Allah — then He is sufficient for him.</div>
+    <div class="ref">Quran 65:3</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">طَلَبُ الْعِلْمِ فَرِيضَةٌ</div>
+    <div class="urdu">علم حاصل کرنا ہر مسلمان پر فرض ہے۔</div>
+    <div class="eng">Seeking knowledge is an obligation upon every Muslim.</div>
+    <div class="ref">Hadith</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">إِنَّ اللَّهَ مُحِبُّ الْمُتَوَكِّلِينَ</div>
+    <div class="urdu">بے شک اللہ توکل کرنے والوں سے محبت کرتا ہے۔</div>
+    <div class="eng">Indeed, Allah loves those who rely on Him.</div>
+    <div class="ref">Quran (concept)</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">مَنْ دَلَّ عَلَى خَيْرٍ فَلَهُ مِثْلُ أَجْرِهِ</div>
+    <div class="urdu">جو کسی کو بھلائی کی طرف رہنمائی کرے اسے اس کا اجر بھی ملے گا۔</div>
+    <div class="eng">Whoever guides to good will have a reward like it.</div>
+    <div class="ref">Hadith</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ</div>
+    <div class="urdu">اور جب میرے بندے تم سے میرے بارے میں پوچھیں تو بے شک میں قریب ہوں۔</div>
+    <div class="eng">And when My servants ask you about Me — indeed I am near.</div>
+    <div class="ref">Quran 2:186 (concept)</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">إِنَّمَا الْمُؤْمِنُونَ إِخْوَةٌ</div>
+    <div class="urdu">مؤمن تو آپس میں بھائی بھائی ہیں۔</div>
+    <div class="eng">The believers are but brothers.</div>
+    <div class="ref">Quran 49:10</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">إِنَّ اللَّهَ غَفُورٌ رَحِيمٌ</div>
+    <div class="urdu">اللہ بخشنے والا، رحم والا ہے۔</div>
+    <div class="eng">Indeed, Allah is Forgiving and Merciful.</div>
+    <div class="ref">Quran 2:199</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">إِٕنَّ مَعَ الْعُسْرِ يُسْرًا</div>
+    <div class="urdu">مشکل کے ساتھ آسانی ہے۔</div>
+    <div class="eng">With hardship there is ease.</div>
+    <div class="ref">Quran 94:6</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">ادْعُوا رَبَّكُمْ تَضَرُّعًا وَخُفْيَةً</div>
+    <div class="urdu">اپنے رب سے عاجزی اور خاموشی میں دعا کرو۔</div>
+    <div class="eng">Call upon your Lord with humility and in private.</div>
+    <div class="ref">Quran 7:55</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">وَاذْكُرْنِي أَذْكُرْكُمْ</div>
+    <div class="urdu">مجھے یاد رکھو، میں تمہیں یاد رکھوں گا۔</div>
+    <div class="eng">Remember Me; I will remember you.</div>
+    <div class="ref">Quran 2:152</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">الْحَيَاءُ مِنَ الإِيمَانِ</div>
+    <div class="urdu">حیا ایمان کا حصہ ہے۔</div>
+    <div class="eng">Modesty is part of faith.</div>
+    <div class="ref">Hadith</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">إِنَّ اللَّهَ يُحِبُّ التَّوَّابِينَ</div>
+    <div class="urdu">اللہ توبہ کرنے والوں سے محبت کرتا ہے۔</div>
+    <div class="eng">Indeed, Allah loves those who repent.</div>
+    <div class="ref">Quran 2:222</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">أَكْمَلُ الْمُؤْمِنِينَ إِيْمَانًا أَحْسَنُهُمْ خُلُقًا</div>
+    <div class="urdu">ایمان میں کامل وہ ہیں جن کا اخلاق بہترین ہے۔</div>
+    <div class="eng">The most perfect believers in faith are the best in character.</div>
+    <div class="ref">Hadith</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">لَا ضَرَرَ وَلَا ضِرَارَ</div>
+    <div class="urdu">نصیحت: نہ نقصان پہنچاؤ، نہ نقصان لوٹو۔</div>
+    <div class="eng">There is to be no harm nor reciprocating harm.</div>
+    <div class="ref">Hadith</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">وَمَا تَوْفِيقِي إِلَّا بِاللَّهِ</div>
+    <div class="urdu">میری کامیابی صرف اللہ کے ذریعے ہے۔</div>
+    <div class="eng">And my success is not but through Allah.</div>
+    <div class="ref">Quran (concept)</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">الْقُرْآنُ هُوَ الشِّفَاءُ</div>
+    <div class="urdu">قرآن شفاء ہے۔</div>
+    <div class="eng">The Qur'an is healing.</div>
+    <div class="ref">Hadith (scholarly phrasing)</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ</div>
+    <div class="urdu">اللہ کے نزدیک تم میں سب سے شریف وہ ہے جو سب سے زیادہ پرہیزگار ہے۔</div>
+    <div class="eng">Indeed the most noble of you before Allah is the most righteous of you.</div>
+    <div class="ref">Quran 49:13</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">مَنْ أَحَبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ</div>
+    <div class="urdu">جو اپنے بھائی کے لیے ویسا چاہے جیسا وہ اپنے لیے چاہتا ہے۔</div>
+    <div class="eng">Love for your brother what you love for yourself.</div>
+    <div class="ref">Hadith</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">إِنَّمَا الْمُؤْمِنُونَ الَّذِينَ إِذَا ذُكِرَ اللَّهُ</div>
+    <div class="urdu">سچے مؤمن وہ ہیں جن کے دل اللہ کے ذکر پر ڈر جاتے ہیں۔</div>
+    <div class="eng">True believers are those whose hearts tremble at the remembrance of Allah.</div>
+    <div class="ref">Quran (concept)</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">ادْعُوا رَبَّكُمْ تَضَرُّعًا</div>
+    <div class="urdu">اپنے رب سے عاجزی سے دعا کرو۔</div>
+    <div class="eng">Call upon your Lord with humility.</div>
+    <div class="ref">Quran 7:55</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">أَحَيّوا وَتَرَاحَمُوا</div>
+    <div class="urdu">ایک دوسرے سے محبت کرو اور رحم کرو۔</div>
+    <div class="eng">Show mercy and love to one another.</div>
+    <div class="ref">Hadith (general teaching)</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">إِنَّ مَعَ الْعُسْرِ يُسْرًا</div>
+    <div class="urdu">مشکل کے ساتھ آسانی ہے۔</div>
+    <div class="eng">With hardship there is ease.</div>
+    <div class="ref">Quran 94:6</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">وَاسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ</div>
+    <div class="urdu">صبر اور نماز کے ساتھ مدد چاہو۔</div>
+    <div class="eng">Seek help through patience and prayer.</div>
+    <div class="ref">Quran 2:45 (concept)</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">إِنَّمَا الْعِبَادَةُ الدُّعَاءُ</div>
+    <div class="urdu">عبادت دراصل دعا ہے۔</div>
+    <div class="eng">Worship is supplication (du'a).</div>
+    <div class="ref">Hadith</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">افْعَلْ خَيْرًا تُحِبِّهِ النَّفْسُ</div>
+    <div class="urdu">بھلائی کرو جسے نفس پسند کرے۔</div>
+    <div class="eng">Do good that pleases the soul.</div>
+    <div class="ref">General Islamic teaching</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">وَإِنَّكَ لَعَلَىٰ خُلُقٍ عَظِيمٍ</div>
+    <div class="urdu">بے شک تم بلند خُلق ہو۔</div>
+    <div class="eng">Indeed, you are of great moral character.</div>
+    <div class="ref">Quran 68:4</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">وَمَا تَوْفِيقِي إِلَّا بِاللَّهِ</div>
+    <div class="urdu">میری رہنمائی صرف اللہ کے ذریعے ہے۔</div>
+    <div class="eng">My success is only by Allah.</div>
+    <div class="ref">Quran (concept)</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">اِسْتَغْفِرُوا اللَّهَ</div>
+    <div class="urdu">اللہ سے مغفرت طلب کرو۔</div>
+    <div class="eng">Ask Allah for forgiveness.</div>
+    <div class="ref">Quran/Hadith guidance</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">مَنْ عَمِلَ صَالِحًا فَلِنَفْسِهِ</div>
+    <div class="urdu">جو نیکی کرے وہ اپنے لیے کرے گا۔</div>
+    <div class="eng">Whoever does good does it for his own soul.</div>
+    <div class="ref">Quran (general)</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">إِنَّمَا الْمُؤْمِنُونَ الَّذِينَ...</div>
+    <div class="urdu">مؤمن وہ ہیں جو اللہ کے ذکر سے دل ڈرتا ہے۔</div>
+    <div class="eng">Believers are those who respond to God's remembrance.</div>
+    <div class="ref">Quran (concept)</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">وَاتَّقُوا يَوْمًا تُرْجَعُونَ فِيهِ إِلَى اللَّهِ</div>
+    <div class="urdu">اس دن سے ڈرو جس دن تم اللہ کی طرف لوٹے جاؤ گے۔</div>
+    <div class="eng">And fear the Day when you will be returned to Allah.</div>
+    <div class="ref">Quran (reminder)</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">ادْعُوا رَبَّكُمْ بِخَوْفٍ وَطَمَعٍ</div>
+    <div class="urdu">اپنے رب کو خوف و امید کے ساتھ پکارو۔</div>
+    <div class="eng">Call upon your Lord with fear and hope.</div>
+    <div class="ref">Quran/teaching</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">إِنَّمَا الْحَيَاةُ دُنْيَا</div>
+    <div class="urdu">یہ زندگی محض دنیا ہے۔</div>
+    <div class="eng">This life is only the worldly life.</div>
+    <div class="ref">Quran (reminder)</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ</div>
+    <div class="urdu">تم میں سب سے بہتر وہ ہے جو قرآن سیکھے اور سکھائے۔</div>
+    <div class="eng">The best of you are those who learn the Quran and teach it.</div>
+    <div class="ref">Hadith</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">الْقُرْآنُ نُورٌ</div>
+    <div class="urdu">قرآن روشنی ہے۔</div>
+    <div class="eng">The Qur'an is light.</div>
+    <div class="ref">Scholarly phrasing/Hadith</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">وَأَقِمِ الصَّلَاةَ لِذِكْرِي</div>
+    <div class="urdu">نماز قائم رکھو تاکہ میرا ذکر ہو۔</div>
+    <div class="eng">And establish prayer for My remembrance.</div>
+    <div class="ref">Quran 20:14</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">مَنْ صَلَّى وَتَرَكَ الذُّنُوبَ صَفَتْ قَلْبُهُ</div>
+    <div class="urdu">جو نماز قائم کرے اور گناہوں سے پرہیز کرے اس کا دل صاف ہوگا۔</div>
+    <div class="eng">Prayer and refraining from sin purify the heart.</div>
+    <div class="ref">Hadith/teachings</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">أَحَبُّ الْأَعْمَالِ إِلَى اللَّهِ أَدْوَمُهَا</div>
+    <div class="urdu">اللہ کے نزدیک سب سے محبوب عمل وہ ہے جو مستقل ہو۔</div>
+    <div class="eng">The most beloved deeds to Allah are those done consistently.</div>
+    <div class="ref">Hadith</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">إِنَّ اللَّهَ مَعَ الْمُتَّقِينَ</div>
+    <div class="urdu">اللہ متقیوں کے ساتھ ہے۔</div>
+    <div class="eng">Indeed, Allah is with the righteous.</div>
+    <div class="ref">Quran (concept)</div>
+  </div>
+
+  <div class="card">
+    <div class="arabic">سُبْحَانَ اللَّهِ وَبِحَمْدِهِ</div>
+    <div class="urdu">اللہ کی پاکی اور اس کی تعریف ہو۔</div>
+    <div class="eng">Glory be to Allah and praise be to Him.</div>
+    <div class="ref">Dhikr practice / Hadith</div>
+  </div>
+
+  <div style="text-align:center;color:#666;margin-top:18px;font-size:0.95rem">© 2025 My Mind Map —Created by A.M.CHUGHTAI</div>
+
+<script>   
+ // Dark mode
+    function toggleMode(){ document.body.classList.toggle('dark-mode'); }
+	</script>
+</body>
+</html>
